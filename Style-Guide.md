@@ -3,4 +3,4 @@
 * Use XML documentation to document properties
 * **DON'T FORGET TO MERGE YOUR CHANGES ONTO MASTER**
 * Don't make super long methods
-
+* Add bound checking whenever you access big arrays
