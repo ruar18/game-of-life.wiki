@@ -1,4 +1,6 @@
 * Boolean variables/methods should be "expression-like" (e.g. "IsStarving()" instead of "CheckStarvation()") 
-* Use default properties when you can (e.g. "public int DeathNumber{get; set;}")
+* Use **auto properties** when you can (e.g. "public int DeathNumber{get; set;}")
 * Use XML documentation to document properties
+* **DON'T FORGET TO MERGE YOUR CHANGES ONTO MASTER**
+* Don't make super long methods
 
