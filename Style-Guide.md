@@ -5,3 +5,4 @@
 * Don't make super long methods
 * Add bound checking whenever you access big arrays
 * Use American spelling
+* When XML documenting, try to use the `<remark>` tag to write your name as the author of the method/property.
